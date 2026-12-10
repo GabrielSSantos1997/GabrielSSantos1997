@@ -51,13 +51,16 @@ Em todo projeto, segurança e proteção de dados entram no planejamento, não n
         <li>Balcão com botões grandes e impressão direta na térmica</li>
         <li>Perfis de acesso e cancelamento protegido por senha</li>
         <li>Cardápio administrável e pedidos do dia com faturamento</li>
+        <li>Abertura e fechamento de caixa com contagem às cegas e cálculos feitos no servidor</li>
         <li>Temas automáticos de datas comemorativas e versão para celular</li>
         <li>Em uso diário no balcão de um restaurante em Porto Alegre</li>
         <li>Publicação automática com GitHub Actions: a atualização chega ao cliente em menos de 1 minuto</li>
         <li>Segurança testada: revisão de código, teste externo e HTTPS obrigatório</li>
       </ul>
       <p><img src="https://img.shields.io/badge/PHP-0D3B44?style=flat-square&logo=php&logoColor=3EE0D0" alt="PHP" /> <img src="https://img.shields.io/badge/MySQL-0D3B44?style=flat-square&logo=mysql&logoColor=3EE0D0" alt="MySQL" /> <img src="https://img.shields.io/badge/JavaScript-0D3B44?style=flat-square&logo=javascript&logoColor=3EE0D0" alt="JavaScript" /></p>
-      <p><img src="assets/pdv-balcao.png" alt="Tela de balcão do PDV" width="100%" /></p>
+      <p><img src="assets/balcao.png" alt="Balcão do PDV" width="100%" /></p>
+      <p><img src="assets/caixa.png" alt="Fechamento de caixa com contagem às cegas" width="100%" /><br>
+      <sub>Fechamento de caixa com contagem às cegas</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3>Gestão de relacionamento para campanha</h3>
