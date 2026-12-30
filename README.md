@@ -89,12 +89,14 @@ Em todo projeto, segurança e proteção de dados entram no planejamento, não n
       <p><strong>O que foi feito</strong></p>
       <ul>
         <li>10 mundos e 100 fases, com cerca de mil falas gravadas</li>
+        <li>Inglês com números e cores, em pergunta falada e escrita</li>
         <li>Escrita com o dedo e personagem que a criança monta</li>
         <li>Painel dos pais com desempenho e limite de tempo</li>
         <li>Funciona sem internet, com login por código enviado por e-mail e testes automáticos</li>
       </ul>
       <p><img src="https://img.shields.io/badge/React-0D3B44?style=flat-square&logo=react&logoColor=3EE0D0" alt="React" /> <img src="https://img.shields.io/badge/Three.js-0D3B44?style=flat-square&logo=threedotjs&logoColor=3EE0D0" alt="Three.js" /> <img src="https://img.shields.io/badge/PHP-0D3B44?style=flat-square&logo=php&logoColor=3EE0D0" alt="PHP" /> <img src="https://img.shields.io/badge/MySQL-0D3B44?style=flat-square&logo=mysql&logoColor=3EE0D0" alt="MySQL" /> <img src="https://img.shields.io/badge/PWA-0D3B44?style=flat-square&logo=pwa&logoColor=3EE0D0" alt="PWA" /></p>
-      <p><img src="assets/app-galaxia.webp" alt="Galáxia com os 10 mundos do jogo" width="32%" /> <img src="assets/app-fase.webp" alt="Fase de contas do jogo, com três botões grandes de resposta" width="32%" /> <img src="assets/app-painel.webp" alt="Painel dos pais com desempenho em cada mundo (dados de teste)" width="32%" /></p>
+      <p><img src="assets/app-1-login.webp" alt="Login dos pais, na galáxia" width="32%" /> <img src="assets/app-2-carrossel.webp" alt="Os 10 mundos" width="32%" /> <img src="assets/app-3-ingles.webp" alt="Mundo do Inglês, com a pergunta &quot;Qual é o número five?&quot;" width="32%" /><br>
+      <img src="assets/app-4-contas.webp" alt="Contas na pista de corrida" width="32%" /> <img src="assets/app-5-guarda.webp" alt="Guarda-roupa do personagem" width="32%" /> <img src="assets/app-6-painel.webp" alt="Painel dos pais (dados de teste)" width="32%" /></p>
     </td>
   </tr>
 </table>
